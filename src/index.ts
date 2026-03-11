@@ -84,6 +84,8 @@ const handleContract = (request: Request): Response => {
 		listing: {
 			title: SERVICE_NAME,
 			description: SERVICE_DESCRIPTION,
+			category: 'utilities',
+			tags: ['qr-code', 'image', 'url', 'svg', 'png', 'encode'],
 			listingState: 'published',
 			price: { currency: 'USD', amountCents: COST, unit: 'call' },
 			runContract,
